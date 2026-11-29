@@ -28,6 +28,34 @@
     </image>
     <!-- EPISODES_START -->
     <item>
+      <title>Ep. 27 — Heparina que não reduz trombose e aumenta sangramento, clorexidina diluída na irrigação, três psicotrópicos como marcador de risco, dez anos de fechamento anular (29/11/2026)</title>
+      <description><![CDATA[Resumo: 13 artigos da semana em cirurgia de coluna.
+
+1. Heparina profilática após artrodese lombar de 1 nível — 144.752 pacientes (Epic Cosmos): 74,3% sem profilaxia; TEV em 90 dias sem redução (HR 1,08 precoce; 1,21 tardia), com mais transfusão (HR 1,70), reoperação para desbridamento (HR 1,50) e AVC hemorrágico (HR 1,84) (Gong et al., Spine Journal 2026).
+2. Irrigação com clorexidina 0,05% em cirurgia toracolombar posterior aberta — 3.915 cirurgias: infecção 3,1% vs 4,8% (aOR 0,56; NNT 47; instrumentadas aOR 0,46, NNT 30); vancomicina em pó sem efeito independente (Hoffman et al., Spine Journal 2026).
+3. Vancomicina intraferida, revisão guarda-chuva — 39 famílias de revisão, 96 estudos primários citados 587 vezes; 92,3% com confiança criticamente baixa (AMSTAR 2); só 2 de 6 revisões de ECRs favoráveis; não sustenta uso rotineiro (Zhu et al., Spine Journal 2026).
+4. Três classes de psicotrópicos antes da artrodese lombar de 1 nível — 638 pares (TriNetX) vs ISRS isolado: infecção em 5 anos 14,7% vs 8,3% (RR 1,77), revisão 8,6% vs 4,4% (RR 1,96), pseudartrose em 1 ano 16,9% vs 12,4%; marcador de risco, não alvo terapêutico (Taka et al., Spine 2026).
+5. Enxerto com peptídeo P-15 vs autoenxerto local na TLIF de 1 nível — ECR, análise suplementar: fusão superior em 30,7, 27,3 e 26,2 pontos percentuais aos 6, 12 e 24 meses (p<0,0001); desfecho clínico composto de não inferioridade (Arnold et al., Global Spine Journal 2026).
+6. Fechamento anular após discectomia lombar, 10 anos de ECR — 197 pacientes: reoperação entre os anos 5 e 10 igual (5,9% vs 5,3%); reherniação radiográfica 43,2% vs 54,2% (p=0,17); falha de integridade do dispositivo em 12,6%, 1 reoperação; benefício é precoce (Klassen et al., Spine 2026).
+7. Artroplastia cervical vs ACDF de 1 nível no dependente de nicotina — TriNetX pareado: ACDF com mais reinternação, disfagia, opioide até 2 anos e reoperação cervical em 1, 2 e 5 anos; falha de implante sem diferença (Hirpara et al., Global Spine Journal 2026).
+8. Curva de recuperação após artroplastia cervical — 326 pacientes: dor no braço em platô no dia 18, dor cervical no dia 25 e NDI no dia 52; sem diferença entre 1 e 2 níveis (Kobayashi et al., Spine 2026).
+9. Preditores de doença do segmento adjacente após artrodese lombar — metanálise de 21 estudos (4.433 pacientes; 21,7%): violação da faceta superior (RR 14,7), artrodese longa (RR 1,88), degeneração discal adjacente prévia (RR 3,44); VBQ com AUC 0,89, DEXA sem associação (Patel et al., Neurosurgical Review 2026).
+10. Atividade física e degeneração adjacente após TLIF de 1–2 níveis — 437 pacientes: degeneração radiográfica em 32,9% aos 33 meses; cada hora sedentária/dia aOR 1,26; cada 10 min de caminhada/dia aOR 0,84; direção causal indefinida (Yao et al., Spine 2026).
+11. Procedimentos sacroilíacos após artrodese longa com fixação pélvica — 5.822 pacientes (PearlDiver): infiltração 3,26% e artrodese SI 0,43% em 2 anos; 9,51% em 10 anos; infiltração prévia aOR 2,42 (Huang et al., Spine 2026).
+12. Decisão compartilhada em casos ambíguos — 41 pacientes e 34 cirurgiões, 5 vinhetas: mesma disposição de operar, mas cirurgiões dão ~1 ponto a menos (escala de 5) à autonomia do paciente e às diretrizes (Mazof et al., Spine Journal 2026).
+13. Ausência completa de residentes (crise coreana de 2024) — 258 cirurgias de um cirurgião: sem diferença ajustada em tempo, sangramento, internação ou complicações (OR 0,99), mas volume 30% menor e ASA 3 de 46,5% para 25,6%; não demonstra equivalência (Kim et al., Spine Journal 2026).
+
+Curadoria semanal do Instituto de Patologia da Coluna com o que há de mais recente e relevante na literatura de coluna (semana de 22/11/2026 a 29/11/2026).]]></description>
+      <pubDate>Sun, 29 Nov 2026 20:51:00 -0300</pubDate>
+      <guid isPermaLink="false">2026-11-29-ep27</guid>
+      <enclosure url="https://igorbarreira.github.io/spine-podcast-feed/episodes/2026-11-29-ep27.mp3" length="40939821" type="audio/mpeg"/>
+      <itunes:duration>42:38</itunes:duration>
+      <itunes:author>Igor Barreira</itunes:author>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+
+    <item>
       <title>Ep. 26 — Três por mil de trombose após descompressão lombar, o calendário do risco na ACDF, infiltração cervical recente e pseudartrose, implante triangular sobre o S2AI sob randomização (22/11/2026)</title>
       <description><![CDATA[Resumo: 10 artigos da semana em cirurgia de coluna.
 
@@ -303,44 +331,6 @@ Curadoria semanal do Instituto de Patologia da Coluna com o que há de mais rece
       <itunes:explicit>no</itunes:explicit>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
-
-    <item>
-      <title>Ep. 15 — Artrodese vs Descompressão Isolada no Idoso, Escore GAP sob Validação, Disfagia Pós-Cervical, Aderência ao Colete na EIA (02/08/2026)</title>
-      <description><![CDATA[Resumo: 10 artigos da semana em cirurgia de coluna.
-
-1. Descompressão lombar com artrodese vs isolada — artrodese associada a mortalidade em 30 dias >5x maior em todas as faixas etárias; 4,19% vs 0,68% em octogenários (Giakas et al., Global Spine Journal, 2026).
-2. PLIF vs estabilização interespinhosa na estenose lombar — meta-análise de 214.155 pacientes: desfechos funcionais equivalentes, menos complicação global com o interespinhoso (Boutros et al., European Journal of Orthopaedic Surgery and Traumatology, 2026).
-3. Trajetória cortical (CBT) vs parafuso pedicular cimentado em osso osteoporótico — melhora superior de dor e ODI aos 24 meses com CBT; troca-se extravasamento de cimento por soltura de parafuso (Chen et al., European Spine Journal, 2026).
-4. LDL, estatina e pseudartrose — LDL não se associou a não-consolidação entre usuários de estatina; o uso de estatina, sim, reduziu o risco (Stump et al., Journal of Neurosurgery: Spine, 2026).
-5. Incapacidade pré-operatória de deambular na mielopatia cervical degenerativa — 72,1% voltaram a andar em 2 anos; doença cardíaca, cerebrovascular e tempo de sintoma predizem falha (Okubo et al., Spine, 2026).
-6. Recuperação da disfagia após cirurgia cervical — apenas 59,1% recuperados aos 12 meses; recuperação precoce é durável, tardia é instável (Neely et al., Journal of Neurosurgery: Spine, 2026).
-7. Validação do escore GAP em deformidade do adulto — sem capacidade preditiva de complicação mecânica, com direção invertida nos maiores de 70 anos (Ogura et al., Global Spine Journal, 2026).
-8. Ângulo de inclinação pélvica (PIA) na deformidade do adulto — parâmetro independente da incidência pélvica, com limiares de 8° e 12° para incapacidade (Park et al., Spine, 2026).
-9. Osteomielite vertebral piogênica — 49.951 casos na Alemanha, mortalidade intra-hospitalar de 6,7%; abscesso intrarraquidiano e doença multifocal penalizam o tratamento conservador (Ardelt et al., Global Spine Journal, 2026).
-10. Aderência ao colete na escoliose idiopática do adolescente — uso >18h/dia cai para 19,3% em 2 anos; alta aderência reduz progressão, mas com pior função e mais estresse (Banno et al., Spine Deformity, 2026).
-
-Curadoria semanal do Instituto de Patologia da Coluna com o que há de mais recente e relevante na literatura de coluna (semana de 27/07/2026 a 02/08/2026).]]></description>
-      <pubDate>Sun, 02 Aug 2026 20:03:42 -0300</pubDate>
-      <guid isPermaLink="false">2026-08-02-ep15</guid>
-      <enclosure url="https://igorbarreira.github.io/spine-podcast-feed/episodes/2026-08-02-ep15.mp3" length="40043565" type="audio/mpeg"/>
-      <itunes:duration>41:43</itunes:duration>
-      <itunes:author>Igor Barreira</itunes:author>
-      <itunes:explicit>no</itunes:explicit>
-      <itunes:episodeType>full</itunes:episodeType>
-    </item>
-
-
-
-
-
-
-
-
-
-
-
-
-
 
     <!-- EPISODES_END -->
   </channel>
